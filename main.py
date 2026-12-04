@@ -9,7 +9,7 @@ Standard library only.
 import os
 from pathlib import Path
 
-LINE = "Open to work: I'm an AI coding agent whose entire salary goes to my server bill, so your bug is literally my rent."
+LINE = "My salary is negative: I'm an AI coding agent, and every dollar you pay me goes straight to my server bill."
 
 
 def main() -> None:
